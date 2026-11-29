@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "app": "paladins-macros",
+  "name": "Paladins Macros",
+  "version": "0.1.0",
+  "channel": "stable",
+  "tag": "v0.1.0",
+  "sourceRepo": "JerryT2T/paladins-macros",
+  "sourceCommit": "61661b1c74b6710cb64cded9adf36198e0dc617f",
+  "publishedAt": "2026-11-29T09:56:24.746Z",
+  "notesUrl": "https://github.com/JerryT2T/paladins-macros-releases/releases/tag/v0.1.0",
+  "assets": [
+    {
+      "name": "PaladinsMacros-portable-x64.zip",
+      "kind": "portable",
+      "size": 60414,
+      "sha256": "179e8005b490de27bce75ea1b6ef112ed3d12870622da575b34d83326853b02e",
+      "url": "https://github.com/JerryT2T/paladins-macros-releases/releases/download/v0.1.0/PaladinsMacros-portable-x64.zip"
+    },
+    {
+      "name": "PaladinsMacros-x64.exe",
+      "kind": "exe",
+      "size": 105472,
+      "sha256": "656e8b944729e8531835bd55c105a8ef730b61957f2e6e93315d21cf88f1bff3",
+      "url": "https://github.com/JerryT2T/paladins-macros-releases/releases/download/v0.1.0/PaladinsMacros-x64.exe"
+    }
+  ]
+}
